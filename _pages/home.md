@@ -35,15 +35,15 @@ Below is a selection of advocacy publications and policy reports Cyrus wrote or 
 
 
 
+
 <div markdown="0" class="container-fluid-card">
 <div class="row"> <div class="col-sm-6 clearfix">
 <h4 class="section-heading">Invisible Victims: Uncovering the Victimization-to-Incarceration Pipeline</h4>
- <p><a href="https://justsafe.org/resources/invisible-victims/">Invisible Victims</a> highlights the victimization histories of people entering prison or jail for the first time. Drawing on an analysis of the National Longitudinal Survey of Adolescent to Adult Health, my coauthors and I reveal staggering levels of violent victimization among incarcerated people. The typical person entering jail or prison for the first time has already been a victim of violence at least four times.</p>
- <p>This report was featured in [The Washington Post](https://www.washingtonpost.com/nation/2026/11/19/most-people-who-go-jail-or-prison-were-victims-violence-first-study-finds/) and [The Guardian](https://www.theguardian.com/us-news/2026/nov/20/us-prison-violence-victims-study).</div>
- <div class="col-sm-6 clearfix"> <a href="https://justsafe.org/resources/keys-safety-why-housing-protections-increase-safety-all/"> <img class="img-responsive" width="270px" src="{{ site.url }}{{ site.baseurl }}/images/picpic/keys-to-safety-image.png" style="border: 1px solid #555;" alt="a picture of the published report"> </a> </div>
+<p><a href="https://justsafe.org/resources/invisible-victims/">Invisible Victims</a> highlights the victimization histories of people entering prison or jail for the first time. Drawing on an analysis of the National Longitudinal Survey of Adolescent to Adult Health, my coauthors and I reveal staggering levels of violent victimization among incarcerated people. The typical person entering jail or prison for the first time has already been a victim of violence at least four times.</p>
+<p>This report was featured in <a href="https://www.washingtonpost.com/nation/2026/11/19/most-people-who-go-jail-or-prison-were-victims-violence-first-study-finds/">The Washington Post</a> and <a href="https://www.theguardian.com/us-news/2026/nov/20/us-prison-violence-victims-study">The Guardian</a>.</p>
+</div> <div class="col-sm-6 clearfix"> <a href="https://justsafe.org/resources/invisible-victims/"> <img class="img-responsive" width="270px" src="{{ site.url }}{{ site.baseurl }}/images/picpic/invisible-victims.webp" style="border: 1px solid #555;" alt="a picture of the published report"> </a> </div>
 </div>
 </div>
-
 
 <div markdown="0" class="container-fluid-card">
 <div class="row"> <div class="col-sm-6 clearfix">
